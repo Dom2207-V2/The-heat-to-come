@@ -2,7 +2,7 @@
 
 ## Supported version
 
-This policy covers the published 2.5.1 security maintenance distribution. Earlier 2.5.0 downloads are superseded by 2.5.1.
+This policy covers the Campus in movimento 2.6.0 distribution. The older Windows 2.5.1 package remains available at its historical address.
 
 ## Reporting a vulnerability
 
@@ -20,6 +20,6 @@ The educational model's assumptions and disagreements about simulated values are
 
 ## Response and updates
 
-The maintainer will validate the report, identify affected release hashes and, when needed, publish a new version or advisory. A published `2.5.1` asset or tag is never replaced in place; corrected binaries receive a new version such as `2.5.2`.
+The maintainer will validate the report, identify affected release hashes and, when needed, publish a new version or advisory. Each corrected public package receives a new version.
 
 No fixed response-time commitment is offered.

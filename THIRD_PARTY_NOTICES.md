@@ -1,4 +1,4 @@
-# Third-party notices for 2.5.1
+# Third-party notices for 2.6.0
 
 This distribution contains compiled third-party components. The licences below apply only to their respective components; they do not grant a licence to the complete game, its name, logo, editorial content or development repository.
 
@@ -23,9 +23,11 @@ This distribution contains compiled third-party components. The licences below a
 
 The audio sources are *Above the Clouds*, *Broken Suspense* and *Auspicious Flutes*. Attribution is retained as provenance even though CC0 does not require it. The runtime files are frame-aligned derivatives of immutable source recordings.
 
-## Windows package
+## Earlier Windows package
 
-The Windows ZIP includes the official Node.js 22.23.3 x64 executable and its consolidated licence at `THIRD-PARTY-LICENSES/Node-v22.23.3-LICENSE.txt`. Its executable hash is checked against the upstream release. SheetJS 0.20.3 is bundled from the official self-contained release; older component licence texts remain included as provenance. No package manager, dependency download or external SheetJS service is required at runtime.
+The retained 2.5.1 Windows ZIP includes the official Node.js 22.23.3 x64 executable and its consolidated licence at `THIRD-PARTY-LICENSES/Node-v22.23.3-LICENSE.txt`. Its executable hash is checked against the upstream release. SheetJS 0.20.3 is bundled from the official self-contained release; older component licence texts remain included as provenance. No package manager, dependency download or external SheetJS service is required at runtime.
+
+The 2.6.0 offline edition runs directly in a browser. Its ZIP includes the applicable licence texts.
 
 ## Network boundary
 

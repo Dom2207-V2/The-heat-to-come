@@ -1,6 +1,6 @@
-# Privacy notice for The Heat to Come 2.5.1
+# Privacy notice for The Heat to Come 2.6.0
 
-Documentation revision: 26 September 2026. Local release dossier; online publication has not been performed.
+Campus in movimento, application 2.6.0.
 
 This notice describes the behaviour of the compiled game and distinguishes device-local records from the technical data processed by GitHub when it hosts the repository, Release files and Pages site.
 
@@ -12,6 +12,7 @@ The game stores the following records locally in the browser, with session or in
 
 - audio, motion, sensory-intensity and tutorial preferences;
 - the planning draft, current run and completed-run archive, including scenario, random seed, interventions, events, choices, metrics and score;
+- the illustrated campus journal, including up to three player-selected frames of game artwork and the location and turn of each photograph. A new run or imported game starts a new album. JSON and XLSX transfer the scientific run; photographs stay in the local browser;
 - an optional local playtest trace, only when the user deliberately enables that feature.
 
 These records are used to operate, resume and review the game. They are not automatically sent to the repository owner, an educational institution or another service. The score evaluates a simulated game, not the person playing it.

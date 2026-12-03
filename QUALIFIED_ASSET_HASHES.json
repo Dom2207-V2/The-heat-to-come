@@ -1,7 +1,7 @@
 {
-  "applicationVersion": "2.5.0",
-  "scope": "Asset bytes verified against the corrected G1 run03 build; whole candidate qualification is recorded separately in its handoff. Future package verification remains separate.",
-  "buildSha256": "18595a12df2355a40892d0a331a7464c87bc5d072d9eb2501512607c4f60e45c",
+  "applicationVersion": "2.6.0",
+  "scope": "Paths in files are relative to game/. The inline game includes the new campus illustrations, type, and audio. Standalone legacy resources retain their existing URLs.",
+  "buildSha256": "b1cb434f2234f7a851137cbaec467d470a7653523e578600c38e9d4b81f8d838",
   "files": [
     {
       "path": "assets/intervention_symbols_v2_1-CgfjgaPB.svg",
@@ -97,6 +97,11 @@
       "path": "audio/silent-risk-tension.mp3",
       "bytes": 726657,
       "sha256": "7babf1c534ceec82075cca0dbb31d402dbb592bcd1149251820daa854f499608"
+    },
+    {
+      "path": "index.html",
+      "bytes": 26033184,
+      "sha256": "b1cb434f2234f7a851137cbaec467d470a7653523e578600c38e9d4b81f8d838"
     }
   ]
 }

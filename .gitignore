@@ -10,6 +10,7 @@
 !/DOCUMENTATION/workbook/
 !/downloads/
 !/downloads/dossier/
+!/downloads/offline/
 !/downloads/windows/
 !/game/
 !/game/assets/
@@ -19,6 +20,7 @@
 !/.github/workflows/pages.yml
 !/.gitignore
 !/.nojekyll
+!/campus-maris.webp
 !/checksums-sha256.txt
 !/CREDITS_AND_PROVENANCE.md
 !/DISTRIBUTION.json
@@ -68,6 +70,7 @@
 !/DOCUMENTATION/governance/third-party-licenses/wmf-Apache-2.0.txt
 !/DOCUMENTATION/governance/third-party-licenses/word-Apache-2.0.txt
 !/DOCUMENTATION/governance/THIRD_PARTY_NOTICES.md
+!/DOCUMENTATION/index.html
 !/DOCUMENTATION/INDEX.md
 !/DOCUMENTATION/learning/facilitator_guide.md
 !/DOCUMENTATION/learning/player_guide.md
@@ -83,6 +86,7 @@
 !/DOCUMENTATION/workbook/07_workbook_guide.md
 !/DOCUMENTATION/workbook/the-heat-to-come-payoff-v2.5.0.xlsx
 !/downloads/dossier/the-heat-to-come-v2.5.1-dossier.zip
+!/downloads/offline/the-heat-to-come-v2.6.0-offline.zip
 !/downloads/SHA256SUMS.txt
 !/downloads/windows/the-heat-to-come-v2.5.1-windows.zip
 !/game/assets/comfort_zone_placements_v2_1-BE5E10c4.js

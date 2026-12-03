@@ -1,4 +1,4 @@
-# Credits and provenance for 2.5.0
+# Credits and provenance for Campus in movimento 2.6.0
 
 ## Product and content
 
@@ -8,7 +8,7 @@ The game, editorial catalogue, campus compositions, intervention geometry, scena
 
 The compiled application includes the project-supplied tree-and-wave PNG with SHA-256 `7071996a80ab2619febfc181a742247ef935fbcf459dfcde412644200168a457`. The distributed image is a background-removal derivative of the owner-supplied artwork. It is presented as the game's own identity and not as an official SEA-EU or university logo.
 
-Campus geometry, characters, intervention symbols, event presentation and the embedded favicon are original project-authored SVG, CSS, data or image work. No proprietary map, GIS layer, portrait, remote icon set or external image service is included.
+Campus geometry, characters, intervention symbols, event presentation and the embedded favicon are original project-authored SVG, CSS, data or image work. The illustrated campus atlas plates were generated with ImageGen using the project's campus briefs. Maris Central also appears on the landing page. Character movement, photographic interactions and planning soundscapes come from the project's illustrated editions.
 
 ## Font
 
@@ -20,7 +20,7 @@ The sixteen MP3 files derive from three John Bartmann recordings published under
 
 ## Software components
 
-React, React DOM, Scheduler, SheetJS and its runtime dependencies are listed with exact installed versions in `THIRD_PARTY_NOTICES.md`. The Windows packaging input is Node.js 22.16.0; final 2.5.0 package inclusion is verified during packaging. Their licence texts are under `third-party-licenses/` and remain applicable to those components.
+React, React DOM, Scheduler, SheetJS and its runtime dependencies are listed with exact installed versions in `THIRD_PARTY_NOTICES.md`. The 2.6.0 offline package runs in the browser. The archived 2.5.1 Windows package includes Node.js 22.23.3. Their licence texts are under `third-party-licenses/` and remain applicable to those components.
 
 ## Inspectability
 

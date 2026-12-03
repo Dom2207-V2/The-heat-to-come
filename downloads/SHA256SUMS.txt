@@ -1,2 +1,3 @@
-dc955878640b9c501b33b42bec26251295b88f32d5631b84d1ce977e8f611d73  the-heat-to-come-v2.5.1-windows.zip
-e71bf08b6aaec41e1899945b4ee20d1492b068bc204944b650eee36a750b55c4  the-heat-to-come-v2.5.1-dossier.zip
+e71bf08b6aaec41e1899945b4ee20d1492b068bc204944b650eee36a750b55c4  dossier/the-heat-to-come-v2.5.1-dossier.zip
+e179acfe40353a812ca4b4f598230694d8bc824e45c03934c0038047db2be960  offline/the-heat-to-come-v2.6.0-offline.zip
+dc955878640b9c501b33b42bec26251295b88f32d5631b84d1ce977e8f611d73  windows/the-heat-to-come-v2.5.1-windows.zip

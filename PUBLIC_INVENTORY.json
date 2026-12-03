@@ -1,5 +1,5 @@
 {
-  "version": "2.5.1",
+  "version": "2.6.0",
   "excludes": [
     "PUBLIC_INVENTORY.json",
     "checksums-sha256.txt",
@@ -18,8 +18,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 6151,
-      "sha256": "4571131a38ca48b1f44ebe638d5aed1ca812eb00354189fde7d18191cf537279"
+      "bytes": 6132,
+      "sha256": "8816e0b247757b6d63e05184ec5e1695fcf921d73661684864bd4fb832c05435"
     },
     {
       "path": ".nojekyll",
@@ -27,14 +27,19 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
+      "path": "campus-maris.webp",
+      "bytes": 579922,
+      "sha256": "fd197a80d85d874c541c52779729ad29bdda110c370c6d93f448f98b6faa4f83"
+    },
+    {
       "path": "CREDITS_AND_PROVENANCE.md",
-      "bytes": 2420,
-      "sha256": "51ffff124b53e2d73e87e60be5599e309488babb7974ed18936671852e5b64ee"
+      "bytes": 2582,
+      "sha256": "e18e4f5c663c12293d97dd2469bc57f215cc7d0ba2e6b29b1e6661777f969d66"
     },
     {
       "path": "DISTRIBUTION.json",
-      "bytes": 858,
-      "sha256": "a12c6760081b5566df140fae489ff32e43f8c809c73433881ea9d02d6422d071"
+      "bytes": 1227,
+      "sha256": "1a6a19a6b8db4324afd8b541b7cf93b30de2649c9163e3457be19877a40ff5b6"
     },
     {
       "path": "DOCUMENTATION/editions/04_model_framework.docx",
@@ -267,6 +272,11 @@
       "sha256": "5261a9c8cf59986875368b8359a5f31da0d0fbbea54a8866a51427a4f29f8a7b"
     },
     {
+      "path": "DOCUMENTATION/index.html",
+      "bytes": 2338,
+      "sha256": "c8492c504d522bd53c690005880ccaf2386381aaa73d519c5abd5da9e4a12a17"
+    },
+    {
       "path": "DOCUMENTATION/INDEX.md",
       "bytes": 3724,
       "sha256": "1ad9b5354aba70e599416c9967370969337f9181de5d473d190a07a83de493d0"
@@ -342,9 +352,14 @@
       "sha256": "e71bf08b6aaec41e1899945b4ee20d1492b068bc204944b650eee36a750b55c4"
     },
     {
+      "path": "downloads/offline/the-heat-to-come-v2.6.0-offline.zip",
+      "bytes": 19518692,
+      "sha256": "e179acfe40353a812ca4b4f598230694d8bc824e45c03934c0038047db2be960"
+    },
+    {
       "path": "downloads/SHA256SUMS.txt",
-      "bytes": 206,
-      "sha256": "1d447808287b95236a901c41505d95cea3d3d9963c1f1e8b0dd7cf2472d9ef1e"
+      "bytes": 330,
+      "sha256": "338834c452187325d4ba73955a655b8d3b518ba669144a8ac4dffcdd945a79a4"
     },
     {
       "path": "downloads/windows/the-heat-to-come-v2.5.1-windows.zip",
@@ -503,13 +518,13 @@
     },
     {
       "path": "game/index.html",
-      "bytes": 1236,
-      "sha256": "93a2202247382e511d32ed8fdb13a1621fdfefc834c36754aba8794349a8eb2e"
+      "bytes": 26033184,
+      "sha256": "b1cb434f2234f7a851137cbaec467d470a7653523e578600c38e9d4b81f8d838"
     },
     {
       "path": "index.html",
-      "bytes": 4753,
-      "sha256": "e466231edf49820dee75c19ef48b79396dae1264e53753b644a55925ed32adbc"
+      "bytes": 3785,
+      "sha256": "cc7765e92a41e58f231936dbba196b5abc3c2d1203fa49026e5e3ffc2e5860bb"
     },
     {
       "path": "LICENSE.txt",
@@ -518,33 +533,33 @@
     },
     {
       "path": "PRIVACY.md",
-      "bytes": 3651,
-      "sha256": "2251438ed80ad4beee9b10e4f8de2f2d923be512d13301fa9aa2020321b4e813"
+      "bytes": 3809,
+      "sha256": "80d70e42aed8524620d252d4b0df67e67014fff58e9133217fac126f80a5d0af"
     },
     {
       "path": "PUBLIC_ALLOWLIST.json",
-      "bytes": 6580,
-      "sha256": "1096514d24b1610035b60bba1522ff3a3e12c3fca9572c5108c30975e1220aaa"
+      "bytes": 6566,
+      "sha256": "7150eba31ac893c6b89c2254278c7a27bcb0b7c55bd77d56224c7b04e24697ac"
     },
     {
       "path": "QUALIFIED_ASSET_HASHES.json",
-      "bytes": 3689,
-      "sha256": "ba930e2c1260b9ec240cdafc7c832ce3d49f0882fdd2468e42ab4154bf4ae7f5"
+      "bytes": 3728,
+      "sha256": "433dd521a844745e422651e343f1ff763bfd25977e96e462e6155e8679367943"
     },
     {
       "path": "README.md",
-      "bytes": 4345,
-      "sha256": "5260f2a2f9dfe01063bf278c70bbb62bf040d81bb073c91d93f1781e5ab64b60"
+      "bytes": 1797,
+      "sha256": "27ba9eecfc47907f1d078811c1d62191d35e978017ac4f9c848c645b60143122"
     },
     {
       "path": "SECURITY.md",
-      "bytes": 1746,
-      "sha256": "3283be47e1c8279b073f64e1af092a6000d6da69626550ce6d12e8afd9e1bf25"
+      "bytes": 1673,
+      "sha256": "2e13c2740e59321d2dae43f9ad45fcabc39400018aa9d7d740a9f0dd95c9b999"
     },
     {
       "path": "SUPPORT.md",
-      "bytes": 1453,
-      "sha256": "ba3f52a940a57be77fd43fd68cdd1b522c251a093a2824a8e7cce2439d1ba663"
+      "bytes": 1199,
+      "sha256": "fa0669bf6fa7bc90a4f2fe3571ac5709535fc40f138b8d06421404e5ce54d618"
     },
     {
       "path": "third-party-licenses/adler-32-Apache-2.0.txt",
@@ -623,8 +638,8 @@
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
-      "bytes": 2739,
-      "sha256": "5261a9c8cf59986875368b8359a5f31da0d0fbbea54a8866a51427a4f29f8a7b"
+      "bytes": 2832,
+      "sha256": "239b084d21839770249c5d15180ff1d4558cd5af43ad5ea12c5a328e4b4b6010"
     }
   ]
 }
